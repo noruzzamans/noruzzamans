@@ -1,0 +1,30 @@
+name: Update open source figures
+
+on:
+  schedule:
+    - cron: '17 1 * * 1' # Mondays at 7:17 AM in Bangladesh (UTC+6).
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update-impact
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Count from GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/sync-impact.py
+
+      - name: Save the result
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/impact.json
+          git diff --staged --quiet || (git commit -m "Update open source figures" && git push)

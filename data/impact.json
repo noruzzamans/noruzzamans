@@ -1,0 +1,2703 @@
+{
+ "checked_on": "2026-12-17",
+ "reviews": 75,
+ "core": {
+  "commits": [
+   {
+    "ref": "r66032",
+    "title": "Editor: Show the featured image label in the post form",
+    "date": "2026-12-16"
+   },
+   {
+    "ref": "r65812",
+    "title": "Tests: Preserve block style variations in multisite revision fixtures",
+    "date": "2026-11-28"
+   },
+   {
+    "ref": "r65770",
+    "title": "Code Quality: Call process_blocks_custom_css() statically",
+    "date": "2026-11-25"
+   },
+   {
+    "ref": "r65535",
+    "title": "Code Modernization: Use the null coalescing assignment operator in wp-includes/option.php",
+    "date": "2026-11-16"
+   },
+   {
+    "ref": "r65530",
+    "title": "Code Modernization: Use the null coalescing assignment operator in wp-includes/comment.php",
+    "date": "2026-11-15"
+   },
+   {
+    "ref": "r65529",
+    "title": "Code Modernization: Use the null coalescing assignment operator for installer API arguments",
+    "date": "2026-11-14"
+   },
+   {
+    "ref": "r65224",
+    "title": "Bundled Themes: Sync Ipsum with its GitHub repository",
+    "date": "2026-11-03"
+   },
+   {
+    "ref": "r65218",
+    "title": "Code Quality: Document theme JSON resolver caches as nullable",
+    "date": "2026-11-03"
+   },
+   {
+    "ref": "r65212",
+    "title": "Editor: allow CSS custom properties in block gap values",
+    "date": "2026-11-02"
+   },
+   {
+    "ref": "r65195",
+    "title": "Code Quality: Declare existing admin globals and simplify variable checks",
+    "date": "2026-11-02"
+   },
+   {
+    "ref": "r65185",
+    "title": "Tests: Correct block template slug assertion argument order",
+    "date": "2026-11-02"
+   },
+   {
+    "ref": "r64677",
+    "title": "Bundled Themes: Ipsum dolor sit amet, consectetur adipiscing elit",
+    "date": "2026-10-22"
+   },
+   {
+    "ref": "r64488",
+    "title": "Editor: Add emoji reactions ❤️ 🎉 😄 👀 🚀",
+    "date": "2026-10-18"
+   },
+   {
+    "ref": "r64436",
+    "title": "Docs: Use @link instead of @see for URL references",
+    "date": "2026-10-17"
+   },
+   {
+    "ref": "r64351",
+    "title": "Administration: Display 404 error for unregistered admin pages",
+    "date": "2026-10-15"
+   },
+   {
+    "ref": "r64325",
+    "title": "Tests: Cover drop-in and must-use plugin discovery",
+    "date": "2026-10-13"
+   },
+   {
+    "ref": "r64310",
+    "title": "Tests: Expand coverage for the icon collections REST endpoint",
+    "date": "2026-10-12"
+   },
+   {
+    "ref": "r64222",
+    "title": "Docs: Improve list table documentation and types",
+    "date": "2026-10-07"
+   },
+   {
+    "ref": "r64111",
+    "title": "Tests: Clarify comparisons in top-level test files",
+    "date": "2026-10-05"
+   },
+   {
+    "ref": "r64107",
+    "title": "Tests: Use strict comparisons for clamped date objects",
+    "date": "2026-10-05"
+   },
+   {
+    "ref": "r64106",
+    "title": "Tests: Document term value comparisons",
+    "date": "2026-10-05"
+   },
+   {
+    "ref": "r64105",
+    "title": "Tests: Document post object value comparisons",
+    "date": "2026-10-05"
+   },
+   {
+    "ref": "r64092",
+    "title": "Privacy: Correctly escape page title in get_the_privacy_policy_link()",
+    "date": "2026-10-05"
+   },
+   {
+    "ref": "r64080",
+    "title": "Tests: Document value comparisons in cron tests",
+    "date": "2026-10-03"
+   },
+   {
+    "ref": "r64079",
+    "title": "Tests: Clarify comparisons in multisite tests",
+    "date": "2026-10-03"
+   },
+   {
+    "ref": "r64078",
+    "title": "Tests: Document value comparisons in option tests",
+    "date": "2026-10-03"
+   },
+   {
+    "ref": "r64071",
+    "title": "Tests: Document object value comparisons in post tests",
+    "date": "2026-10-02"
+   },
+   {
+    "ref": "r64070",
+    "title": "Tests: Use strict assertions in REST API tests",
+    "date": "2026-10-02"
+   },
+   {
+    "ref": "r64015",
+    "title": "Tests: Document value comparisons in bookmark tests",
+    "date": "2026-09-30"
+   },
+   {
+    "ref": "r64009",
+    "title": "Tests: Use assertWPError() in post tests",
+    "date": "2026-09-29"
+   },
+   {
+    "ref": "r63637",
+    "title": "Tests: Use assertWPError() in admin post tests",
+    "date": "2026-09-16"
+   },
+   {
+    "ref": "r63630",
+    "title": "Code Quality: Fix the variadic @param in opens_block()",
+    "date": "2026-09-15"
+   },
+   {
+    "ref": "r63615",
+    "title": "Tests: Use assertWPError() for assertions in classic-to-block menu converter tests",
+    "date": "2026-09-14"
+   },
+   {
+    "ref": "r62967",
+    "title": "Users: Show/hide password button icon misaligned",
+    "date": "2026-08-02"
+   },
+   {
+    "ref": "r62587",
+    "title": "Media: Use the default 40px button height in the media modal",
+    "date": "2026-06-30"
+   },
+   {
+    "ref": "r62491",
+    "title": "Docs: Improve WP_List_Table and WP_Plugins_List_Table docblocks",
+    "date": "2026-06-11"
+   },
+   {
+    "ref": "r62483",
+    "title": "Twenty Twenty-One: Add missing documentation for some global variables",
+    "date": "2026-06-10"
+   },
+   {
+    "ref": "r62479",
+    "title": "Twenty Twenty: Add missing documentation for some global variables",
+    "date": "2026-06-09"
+   },
+   {
+    "ref": "r62473",
+    "title": "Twenty Nineteen: Add missing documentation for some global variables",
+    "date": "2026-06-08"
+   },
+   {
+    "ref": "r62472",
+    "title": "Twenty Seventeen: Add missing documentation for some global variables",
+    "date": "2026-06-07"
+   },
+   {
+    "ref": "r62471",
+    "title": "Twenty Sixteen: Add missing documentation for some global variables",
+    "date": "2026-06-06"
+   },
+   {
+    "ref": "r62470",
+    "title": "Media: Reset the URL search parameter when the grid view search is cleared",
+    "date": "2026-06-06"
+   },
+   {
+    "ref": "r62468",
+    "title": "Twenty Fifteen: Add missing documentation for some global variables",
+    "date": "2026-06-05"
+   },
+   {
+    "ref": "r62465",
+    "title": "Twenty Fourteen: Add missing documentation for some global variables",
+    "date": "2026-06-04"
+   },
+   {
+    "ref": "r62456",
+    "title": "Twenty Thirteen: Add missing documentation for some global variables",
+    "date": "2026-06-03"
+   },
+   {
+    "ref": "r62451",
+    "title": "Twenty Twelve: Add missing documentation for some global variables",
+    "date": "2026-06-02"
+   },
+   {
+    "ref": "r62442",
+    "title": "Twenty Eleven: Add missing documentation for some global variables",
+    "date": "2026-06-01"
+   },
+   {
+    "ref": "r62438",
+    "title": "Twenty Ten: Add missing documentation for some global variables",
+    "date": "2026-05-31"
+   },
+   {
+    "ref": "r62290",
+    "title": "Admin Reskin: Add more spacing below the plugin card header",
+    "date": "2026-04-30"
+   },
+   {
+    "ref": "r62191",
+    "title": "Admin Reskin: Change color picker height to match new design system",
+    "date": "2026-04-01"
+   },
+   {
+    "ref": "r62171",
+    "title": "Admin reskin: Remove line-height from input fields",
+    "date": "2026-03-28"
+   },
+   {
+    "ref": "r62163",
+    "title": "Upgrade/Install: Use new default admin color scheme for language dropdown on the setup screen",
+    "date": "2026-03-27"
+   },
+   {
+    "ref": "r62154",
+    "title": "Admin: Add CSS fallback values in button and media views",
+    "date": "2026-03-26"
+   },
+   {
+    "ref": "r62145",
+    "title": "Admin: Use admin color scheme variable for bar, highlight, and contextual help styles",
+    "date": "2026-03-26"
+   },
+   {
+    "ref": "r62113",
+    "title": "Admin Reskin: Correct hover color for links on the login screen",
+    "date": "2026-03-25"
+   },
+   {
+    "ref": "r62106",
+    "title": "Admin: A11y: Fix visibility of pressed button state",
+    "date": "2026-03-24"
+   },
+   {
+    "ref": "r62098",
+    "title": "Media: Implement admin UI changes in the \"Edit Image\" screen and modal",
+    "date": "2026-03-24"
+   },
+   {
+    "ref": "r62090",
+    "title": "Administration: Fix alignment in upload plugin/theme buttons",
+    "date": "2026-03-22"
+   },
+   {
+    "ref": "r62061",
+    "title": "Build/Test Tools: Reclassify json2php as a devDependency",
+    "date": "2026-03-19"
+   },
+   {
+    "ref": "r62025",
+    "title": "Toolbar: add CSS from admin color scheme on front-end",
+    "date": "2026-03-14"
+   },
+   {
+    "ref": "r61989",
+    "title": "Login and Registration: Update logo from blue to gray to match new design",
+    "date": "2026-03-12"
+   },
+   {
+    "ref": "r61941",
+    "title": "Admin: Fix plugin search alignment on intermediate viewports",
+    "date": "2026-03-11"
+   },
+   {
+    "ref": "r61876",
+    "title": "Administration: Update Close icon for dismissible notices",
+    "date": "2026-03-10"
+   },
+   {
+    "ref": "r61860",
+    "title": "Customizer: Set more colors to inherit from admin theme",
+    "date": "2026-03-06"
+   },
+   {
+    "ref": "r61858",
+    "title": "Admin: Fix active filter tab link color",
+    "date": "2026-03-06"
+   },
+   {
+    "ref": "r61854",
+    "title": "Administration: Improve the error message sent when bulk role change skips the current user",
+    "date": "2026-03-06"
+   },
+   {
+    "ref": "r61853",
+    "title": "Code Quality: Explicitly globalize admin menu variables to avoid PHPStan warnings",
+    "date": "2026-03-05"
+   },
+   {
+    "ref": "r61850",
+    "title": "Administration: Ensure the Theme Feature Filter button use the new default Admin colors",
+    "date": "2026-03-05"
+   },
+   {
+    "ref": "r61835",
+    "title": "Administration: Set customizer theme feature filter to compact",
+    "date": "2026-03-05"
+   },
+   {
+    "ref": "r61834",
+    "title": "Administration: Update event-none border in dashboard widget",
+    "date": "2026-03-05"
+   },
+   {
+    "ref": "r61832",
+    "title": "Admin Reskin: Correct color scheme for plugin and theme filters",
+    "date": "2026-03-04"
+   },
+   {
+    "ref": "r61831",
+    "title": "Themes: Remove background on active theme actions",
+    "date": "2026-03-04"
+   },
+   {
+    "ref": "r61807",
+    "title": "Admin Reskin: Correct color scheme for Site Health animation and blue badges",
+    "date": "2026-03-03"
+   },
+   {
+    "ref": "r61785",
+    "title": "Admin: Reskin - fix empty dashboard widget alignment",
+    "date": "2026-03-02"
+   },
+   {
+    "ref": "r61784",
+    "title": "Admin: Reskin - update dismiss icons sizing",
+    "date": "2026-03-02"
+   },
+   {
+    "ref": "r61782",
+    "title": "Customize: Make the \"View All Locations\" link consistent with the new admin styles",
+    "date": "2026-03-02"
+   },
+   {
+    "ref": "r61780",
+    "title": "Admin: Reskin - update active plugin colors",
+    "date": "2026-03-02"
+   },
+   {
+    "ref": "r61779",
+    "title": "Admin: Update focus state on color picker",
+    "date": "2026-03-02"
+   },
+   {
+    "ref": "r61770",
+    "title": "Administration: Consistent styling for site icon setting",
+    "date": "2026-02-27"
+   },
+   {
+    "ref": "r61766",
+    "title": "Code Quality: Replace void with null in union return types in link-template.php",
+    "date": "2026-02-27"
+   },
+   {
+    "ref": "r61762",
+    "title": "Admin: Update admin colors on Privacy Policy screen",
+    "date": "2026-02-27"
+   },
+   {
+    "ref": "r61759",
+    "title": "Admin: Fix alignment of dashboard widgets and welcome panel",
+    "date": "2026-02-27"
+   },
+   {
+    "ref": "r61753",
+    "title": "Code Quality: Initialize $message and $message_class in network_step1()",
+    "date": "2026-02-26"
+   },
+   {
+    "ref": "r61749",
+    "title": "Connectors: Backport Gutenberg connectors screen",
+    "date": "2026-02-26"
+   },
+   {
+    "ref": "r61741",
+    "title": "Administration: Fix plugin and theme installer buttons",
+    "date": "2026-02-25"
+   },
+   {
+    "ref": "r61737",
+    "title": "Admin: Set info notices to use white background",
+    "date": "2026-02-25"
+   },
+   {
+    "ref": "r61735",
+    "title": "Docs: Fix backwards default value for wp_list_users()::exclude_admin",
+    "date": "2026-02-25"
+   },
+   {
+    "ref": "r61717",
+    "title": "Docs: Supply missing documentation in WP_MS_Themes_List_Table",
+    "date": "2026-02-23"
+   },
+   {
+    "ref": "r61716",
+    "title": "Code Quality: Explicitly return null when documented instead of void",
+    "date": "2026-02-23"
+   },
+   {
+    "ref": "r61698",
+    "title": "Docs: Add missing descriptions for WP_MS_Sites_List_Table methods",
+    "date": "2026-02-19"
+   },
+   {
+    "ref": "r61683",
+    "title": "Docs: Add missing descriptions for WP_Media_List_Table methods",
+    "date": "2026-02-18"
+   },
+   {
+    "ref": "r61657",
+    "title": "Docs: Add missing @global descriptions and refine parameter documentations in wp-admin/includes classes",
+    "date": "2026-02-17"
+   },
+   {
+    "ref": "r61638",
+    "title": "Docs: Add missing @global variable descriptions",
+    "date": "2026-02-13"
+   },
+   {
+    "ref": "r61612",
+    "title": "Site Health: Add test and debug data for Opcode Cache",
+    "date": "2026-02-11"
+   },
+   {
+    "ref": "r61604",
+    "title": "Docs: Improve @global annotations in abstract-testcase.php",
+    "date": "2026-02-09"
+   },
+   {
+    "ref": "r61598",
+    "title": "Plugins/Themes: Increase size of drop region for uploads",
+    "date": "2026-02-08"
+   },
+   {
+    "ref": "r61595",
+    "title": "Docs: Document the $wpdb global in wp_register_core_abilities()",
+    "date": "2026-02-07"
+   },
+   {
+    "ref": "r61594",
+    "title": "Docs: Add descriptions and improved typing to @return tags in various admin and includes files",
+    "date": "2026-02-07"
+   },
+   {
+    "ref": "r61592",
+    "title": "Docs: Add missing @global descriptions in wp-admin/includes/schema.php",
+    "date": "2026-02-06"
+   },
+   {
+    "ref": "r61591",
+    "title": "Docs: Document the globals in wp_print_plugin_file_tree()",
+    "date": "2026-02-05"
+   },
+   {
+    "ref": "r61589",
+    "title": "Docs: Document some globals in WP_UnitTestCase_Base class methods",
+    "date": "2026-02-04"
+   },
+   {
+    "ref": "r61584",
+    "title": "Docs: Document the $wp_meta_keys global in meta registration functions",
+    "date": "2026-02-03"
+   },
+   {
+    "ref": "r61572",
+    "title": "Docs: Replace some @see tags with @link for URLs in wp-includes/rest-api/",
+    "date": "2026-02-01"
+   },
+   {
+    "ref": "r61568",
+    "title": "Docs: Replace some @see tags with @link for URLs in wp-admin",
+    "date": "2026-01-31"
+   },
+   {
+    "ref": "r61555",
+    "title": "Posts, Post Types: Clarify \"at a glance\" Dashboard links",
+    "date": "2026-01-29"
+   },
+   {
+    "ref": "r61554",
+    "title": "Script Loader: Preserve original CSS cascade for classic themes when hoisting late-printed styles",
+    "date": "2026-01-29"
+   },
+   {
+    "ref": "r61534",
+    "title": "Twenty Twenty-Five: A11y: Fix color contrast in Written By pattern",
+    "date": "2026-01-27"
+   },
+   {
+    "ref": "r61521",
+    "title": "Docs: Add descriptions to docblocks in WP_Comments_List_Table",
+    "date": "2026-01-23"
+   },
+   {
+    "ref": "r61309",
+    "title": "Twenty Eleven: Improve PHP docblocks with corrected descriptions, missing/corrected tags, and specific types",
+    "date": "2025-11-25"
+   },
+   {
+    "ref": "r59146",
+    "title": "Bundled Themes: Initial import of the Twenty Twenty-Five default theme",
+    "date": "2024-09-30"
+   }
+  ],
+  "open": [
+   {
+    "ref": "#16151",
+    "title": "Tests: Prototype removing required placeholder methods in WP_Test_REST_Controller_Testcase",
+    "date": "2026-11-21"
+   },
+   {
+    "ref": "#16052",
+    "title": "Code Modernization: Use the null coalescing assignment operator in theme-install.php",
+    "date": "2026-11-17"
+   },
+   {
+    "ref": "#16051",
+    "title": "Code Modernization: Use the null coalescing assignment operator in wp-includes/update.php",
+    "date": "2026-11-17"
+   },
+   {
+    "ref": "#16000",
+    "title": "Code Modernization: Use the null coalescing assignment operator in blocks.php",
+    "date": "2026-11-14"
+   },
+   {
+    "ref": "#11087",
+    "title": "Fix missing documentation in Plugins list table",
+    "date": "2026-02-27"
+   },
+   {
+    "ref": "#10731",
+    "title": "Trac 64439: Add theme download capability to Theme Editor",
+    "date": "2026-01-14"
+   }
+  ]
+ },
+ "typescript": {
+  "mine": 199,
+  "total": 434,
+  "reviewed": 37,
+  "packages": {
+   "Block Library": 77,
+   "Editor": 34,
+   "Edit Site": 20,
+   "Data": 15,
+   "Edit Post": 9,
+   "Customize Widgets": 9,
+   "Validation tools": 8,
+   "Edit Widgets": 6,
+   "Storybook": 5,
+   "Block Directory": 5,
+   "Widgets": 3,
+   "Blocks": 3,
+   "Dashboard and Site Editor init": 1,
+   "Block Editor": 1,
+   "TypeScript": 1,
+   "Global Styles UI": 1,
+   "Rich Text": 1
+  }
+ },
+ "projects": [
+  {
+   "slug": "gutenberg",
+   "repo": "WordPress/gutenberg",
+   "name": "Gutenberg",
+   "group": "wordpress",
+   "description": "The WordPress block editor and site editor.",
+   "merged": [
+    {
+     "ref": "#88484",
+     "title": "Dashboard and Site Editor init: Add TypeScript projects",
+     "date": "2026-12-11",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88435",
+     "title": "Validation tools: Convert validate-package-lock to TypeScript",
+     "date": "2026-12-11",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88414",
+     "title": "Validation tools: Convert validate-tsconfig and its test to TypeScript",
+     "date": "2026-12-11",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88403",
+     "title": "Validation tools: Convert test-vitest-consumers to TypeScript",
+     "date": "2026-12-11",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88400",
+     "title": "Validation tools: Convert test-create-block to TypeScript",
+     "date": "2026-12-11",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88396",
+     "title": "Validation tools: Convert check-private-apis to TypeScript",
+     "date": "2026-12-11",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88394",
+     "title": "Validation tools: Convert the dependency check scripts to TypeScript",
+     "date": "2026-12-11",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88391",
+     "title": "Validation tools: Convert the package contents scripts to TypeScript",
+     "date": "2026-12-11",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88390",
+     "title": "Validation tools: Convert check-licenses and check-local-changes to TypeScript",
+     "date": "2026-12-11",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88409",
+     "title": "Mark the font library's vendored code as vendored in .gitattributes",
+     "date": "2026-12-10",
+     "kind": "quality"
+    },
+    {
+     "ref": "#88387",
+     "title": "Edit Post: Narrow the meta boxes height instead of casting it",
+     "date": "2026-12-10",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88252",
+     "title": "Storybook: Convert the Node scripts to TypeScript",
+     "date": "2026-12-08",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88251",
+     "title": "Storybook: Convert the playground stories to TypeScript",
+     "date": "2026-12-08",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88250",
+     "title": "Storybook: Convert the preview config to TypeScript",
+     "date": "2026-12-08",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88246",
+     "title": "Storybook: Convert the decorators and package styles config to TypeScript",
+     "date": "2026-12-08",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88245",
+     "title": "Storybook: Convert the manager config to TypeScript",
+     "date": "2026-12-08",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88184",
+     "title": "Customize Widgets: Remove checkJs: false and add the types field",
+     "date": "2026-12-08",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88182",
+     "title": "Customize Widgets: Convert filters and package entry to TypeScript",
+     "date": "2026-12-08",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88181",
+     "title": "Customize Widgets: Convert controls to TypeScript",
+     "date": "2026-12-08",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88180",
+     "title": "Customize Widgets: Convert the root component and sidebar controls to TypeScript",
+     "date": "2026-12-08",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88179",
+     "title": "Customize Widgets: Convert the sidebar block editor to TypeScript",
+     "date": "2026-12-08",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88177",
+     "title": "Customize Widgets: Convert inserter, header and more menu to TypeScript",
+     "date": "2026-12-08",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88176",
+     "title": "Customize Widgets: Convert keyboard shortcuts and focus control to TypeScript",
+     "date": "2026-12-08",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88174",
+     "title": "Customize Widgets: Convert leaf components to TypeScript",
+     "date": "2026-12-08",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88173",
+     "title": "Customize Widgets: Convert store and utils to TypeScript",
+     "date": "2026-12-08",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88168",
+     "title": "Block Directory: Remove checkJs: false and add the types field",
+     "date": "2026-12-07",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88163",
+     "title": "Block Directory: Convert plugins and package entry to TypeScript",
+     "date": "2026-12-07",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88160",
+     "title": "Block Directory: Convert list and panel components to TypeScript",
+     "date": "2026-12-07",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88158",
+     "title": "Block Directory: Convert leaf components to TypeScript",
+     "date": "2026-12-07",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88157",
+     "title": "Block Directory: Convert store to TypeScript",
+     "date": "2026-12-07",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88125",
+     "title": "Edit Widgets: Remove checkJs: false and add the types field",
+     "date": "2026-12-07",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88123",
+     "title": "Edit Widgets: Convert layout, editor provider and package entry to TypeScript",
+     "date": "2026-12-07",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88121",
+     "title": "Edit Widgets: Convert sidebars and header to TypeScript",
+     "date": "2026-12-07",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88120",
+     "title": "Edit Widgets: Convert small components to TypeScript",
+     "date": "2026-12-07",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88118",
+     "title": "Edit Widgets: Convert hooks, filters and the widget area block to TypeScript",
+     "date": "2026-12-07",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88117",
+     "title": "Edit Widgets: Convert store to TypeScript",
+     "date": "2026-12-07",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88107",
+     "title": "Edit Site: Remove checkJs: false and add the types field",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88106",
+     "title": "Edit Site: Convert layout, app and package entry to TypeScript",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88105",
+     "title": "Edit Site: Convert site editor routes to TypeScript",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88104",
+     "title": "Edit Site: Convert editor and site editor settings to TypeScript",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88103",
+     "title": "Edit Site: Convert page-templates to TypeScript",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88102",
+     "title": "Edit Site: Convert patterns page and sidebar screen to TypeScript",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88100",
+     "title": "Edit Site: Convert navigation menu screens to TypeScript",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88095",
+     "title": "Edit Site: Convert sidebar navigation screens to TypeScript",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88093",
+     "title": "Edit Site: Convert save components, site hub and common commands to TypeScript",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88092",
+     "title": "Edit Site: Convert navigation menu leaf files to TypeScript",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88090",
+     "title": "Edit Site: Convert add-new-template modal and index to TypeScript",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88089",
+     "title": "Edit Site: Convert add-new-template utils and generic modal to TypeScript",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88087",
+     "title": "Edit Site: Convert add-new-post, add-new-pattern and dataviews actions to TypeScript",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88086",
+     "title": "Edit Site: Convert editor and block-editor hooks to TypeScript",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88081",
+     "title": "Edit Site: Convert layout helpers and resizable frame to TypeScript",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88080",
+     "title": "Edit Site: Convert leaf components and hooks to TypeScript",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88079",
+     "title": "Edit Site: Convert sidebar leaf components to TypeScript",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88078",
+     "title": "Edit Site: Convert store actions and index to TypeScript",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88076",
+     "title": "Edit Site: Convert store selectors to TypeScript",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88075",
+     "title": "Edit Site: Convert store leaves and utilities to TypeScript",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88071",
+     "title": "Edit Post: Remove checkJs: false and expose package types",
+     "date": "2026-12-06",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88068",
+     "title": "Edit Post: Convert layout and root index to TypeScript",
+     "date": "2026-12-05",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88067",
+     "title": "Edit Post: Convert store-dependent components to TypeScript",
+     "date": "2026-12-05",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88066",
+     "title": "Edit Post: Convert editor initialization and browser URL to TypeScript",
+     "date": "2026-12-05",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88065",
+     "title": "Edit Post: Convert leaf components and hooks to TypeScript",
+     "date": "2026-12-05",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88064",
+     "title": "Edit Post: Convert store actions and index to TypeScript",
+     "date": "2026-12-05",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88061",
+     "title": "Edit Post: Convert store selectors to TypeScript",
+     "date": "2026-12-05",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88060",
+     "title": "Edit Post: Convert store leaves and utilities to TypeScript",
+     "date": "2026-12-05",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88058",
+     "title": "Editor: Remove checkJs: false from the build tsconfig",
+     "date": "2026-12-05",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87991",
+     "title": "Editor: Convert top-level editor entries and APIs to TypeScript",
+     "date": "2026-12-05",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87990",
+     "title": "Editor: Convert provider, sidebar, and template content panel to TypeScript",
+     "date": "2026-12-05",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87989",
+     "title": "Editor: Convert provider hooks, local autosave monitor, and tests to TypeScript",
+     "date": "2026-12-05",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87986",
+     "title": "Editor: Convert collab-sidebar UI components to TypeScript",
+     "date": "2026-12-05",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87985",
+     "title": "Editor: Convert collab-sidebar utilities and tests to TypeScript",
+     "date": "2026-12-05",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87977",
+     "title": "Editor: Convert visual editor and revisions preview UI to TypeScript",
+     "date": "2026-12-05",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87975",
+     "title": "Editor: Convert revisions diff utilities, post title, and text editor to TypeScript",
+     "date": "2026-12-05",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87972",
+     "title": "Editor: Convert resizable editor, styles canvas, header, and media modal to TypeScript",
+     "date": "2026-12-05",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87971",
+     "title": "Editor: Convert global styles, sidebar, and style book to TypeScript",
+     "date": "2026-12-05",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87947",
+     "title": "Editor: Convert post publish panel and save publish panels to TypeScript",
+     "date": "2026-12-04",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87946",
+     "title": "Editor: Convert template parts, preferences, and start options to TypeScript",
+     "date": "2026-12-04",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87945",
+     "title": "Editor: Convert post template and template actions panel to TypeScript",
+     "date": "2026-12-04",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87944",
+     "title": "Editor: Convert page attributes and revision components to TypeScript",
+     "date": "2026-12-04",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87942",
+     "title": "Editor: Convert post schedule, URL, status, and saved state to TypeScript",
+     "date": "2026-12-04",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87941",
+     "title": "Editor: Convert post author and post excerpt to TypeScript",
+     "date": "2026-12-04",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87940",
+     "title": "Editor: Convert post discussion, format, and featured image to TypeScript",
+     "date": "2026-12-04",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87939",
+     "title": "Editor: Convert post taxonomies and sticky to TypeScript",
+     "date": "2026-12-04",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87906",
+     "title": "Editor: Convert post publish button and post visibility to TypeScript",
+     "date": "2026-12-04",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87905",
+     "title": "Editor: Convert leaf post actions and transform panel to TypeScript",
+     "date": "2026-12-04",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87904",
+     "title": "Editor: Convert upload progress, viewport, and leaf post components to TypeScript",
+     "date": "2026-12-04",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87903",
+     "title": "Editor: Convert document outline, notices, and monitors to TypeScript",
+     "date": "2026-12-04",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87899",
+     "title": "Editor: Convert plugin extensions, pattern modals, and commands to TypeScript",
+     "date": "2026-12-04",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87898",
+     "title": "Editor: Convert autocompleters, media-categories, and more-menu to TypeScript",
+     "date": "2026-12-03",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87897",
+     "title": "Editor: Convert error boundary, toolbar, and keyboard shortcuts to TypeScript",
+     "date": "2026-12-03",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87896",
+     "title": "Editor: Convert lock-unlock and core leaf check/counter components to TypeScript",
+     "date": "2026-12-03",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87878",
+     "title": "Editor: Convert remaining hooks and tests to TypeScript",
+     "date": "2026-12-03",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87877",
+     "title": "Editor: Convert push-changes-to-global-styles and leaf hooks to TypeScript",
+     "date": "2026-12-03",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87876",
+     "title": "Editor: Convert dataviews API and block bindings to TypeScript",
+     "date": "2026-12-03",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87831",
+     "title": "Editor: Convert store actions, private-actions, store index, and tests to TypeScript",
+     "date": "2026-12-03",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87829",
+     "title": "Editor: Convert store reducer, selectors, private-selectors, and tests to TypeScript",
+     "date": "2026-12-03",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87825",
+     "title": "Editor: Convert store leaf helpers, defaults, local-autosave, and tests to TypeScript",
+     "date": "2026-12-02",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87823",
+     "title": "Editor: Convert media utilities, utils index, and tests to TypeScript",
+     "date": "2026-12-02",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87822",
+     "title": "Editor: Convert leaf utilities and tests to TypeScript",
+     "date": "2026-12-02",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87802",
+     "title": "Block Library: Clean up tsconfig and expose package types",
+     "date": "2026-12-02",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87801",
+     "title": "Block Library: Convert root entry files to TypeScript",
+     "date": "2026-12-02",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87798",
+     "title": "Block Library: Convert remaining Navigation block and editor files to TypeScript (Part 3 of 3)",
+     "date": "2026-12-02",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87787",
+     "title": "Block Library: Convert Navigation hooks and helper components to TypeScript (Part 2 of 3)",
+     "date": "2026-12-02",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87785",
+     "title": "Block Library: Convert Navigation Submenu block to TypeScript",
+     "date": "2026-12-02",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87786",
+     "title": "Block Library: Convert Page List and Page List Item blocks to TypeScript",
+     "date": "2026-12-02",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87784",
+     "title": "Block Library: Convert Navigation Link block to TypeScript",
+     "date": "2026-12-02",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87759",
+     "title": "Block Library: Convert Navigation shared utilities and link helpers to TypeScript",
+     "date": "2026-12-01",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87758",
+     "title": "Block Library: Convert Image block to TypeScript",
+     "date": "2026-12-01",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87749",
+     "title": "Block Library: Convert Gallery block to TypeScript",
+     "date": "2026-12-01",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87747",
+     "title": "Block Library: Convert Cover block to TypeScript",
+     "date": "2026-12-01",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87748",
+     "title": "Block Library: Convert Site Logo, Media & Text, and Image utils to TypeScript",
+     "date": "2026-12-01",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87744",
+     "title": "Block Library: Convert Comments block to TypeScript",
+     "date": "2026-12-01",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87743",
+     "title": "Block Library: Convert Math, Audio, and Video blocks to TypeScript",
+     "date": "2026-12-01",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87715",
+     "title": "Block Library: Convert Query block to TypeScript",
+     "date": "2026-12-01",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87708",
+     "title": "Block Library: Convert Icon, Social Links, and File blocks to TypeScript",
+     "date": "2026-12-01",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87718",
+     "title": "Block Library: Convert Playlist and Playlist Track blocks to TypeScript",
+     "date": "2026-12-01",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87682",
+     "title": "Block Library: Convert Table, Table of Contents, and Search blocks to TypeScript",
+     "date": "2026-12-01",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87679",
+     "title": "Block Library: Convert Paragraph, Heading, and Pullquote blocks to TypeScript",
+     "date": "2026-12-01",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87719",
+     "title": "Block Library: Convert Tabs blocks to TypeScript",
+     "date": "2026-12-01",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87716",
+     "title": "Block Library: Convert Social Link block to TypeScript",
+     "date": "2026-12-01",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87709",
+     "title": "Block Library: Convert Terms Query block to TypeScript",
+     "date": "2026-12-01",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87678",
+     "title": "Block Library: Convert List and List Item blocks to TypeScript",
+     "date": "2026-12-01",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87677",
+     "title": "Block Library: Convert Button and Buttons blocks to TypeScript",
+     "date": "2026-12-01",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87654",
+     "title": "Block Library: Convert details, freeform, text-columns, and separator blocks to TypeScript",
+     "date": "2026-11-30",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87647",
+     "title": "Block Library: Convert more, nextpage, column, and columns blocks to TypeScript",
+     "date": "2026-11-30",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87655",
+     "title": "Block Library: Convert quote and html blocks to TypeScript",
+     "date": "2026-11-30",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87649",
+     "title": "Block Library: Convert group and spacer blocks to TypeScript",
+     "date": "2026-11-30",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87653",
+     "title": "Block Library: Convert code, preformatted, and verse blocks to TypeScript",
+     "date": "2026-11-30",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87645",
+     "title": "Block Library: Convert Pattern, Unsupported, Pattern Placeholder, and Shortcode blocks to TypeScript",
+     "date": "2026-11-30",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87627",
+     "title": "Block Library: Convert Post Content, Post Template, and Post Title blocks to TypeScript",
+     "date": "2026-11-30",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87635",
+     "title": "Block Library: Convert Post Date, Time to Read, Post Terms, and Post Navigation Link blocks to TypeScript",
+     "date": "2026-11-30",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87636",
+     "title": "Block Library: Convert Post Excerpt, Post Featured Image, and Latest Posts blocks to TypeScript",
+     "date": "2026-11-30",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87637",
+     "title": "Block Library: Convert Home Link, Footnotes, and Navigation Overlay Close blocks to TypeScript",
+     "date": "2026-11-30",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87625",
+     "title": "Block Library: Convert Post Author, Post Author Biography, Post Author Name, and Avatar blocks to TypeScript",
+     "date": "2026-11-30",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87626",
+     "title": "Block Library: Convert Post Comments Count, Post Comments Form, and Post Comments Link blocks to TypeScript",
+     "date": "2026-11-30",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#86230",
+     "title": "Social Links: Enable viewport state values for icon size",
+     "date": "2026-11-30",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#87612",
+     "title": "Block Library: Convert Term Description block to TypeScript",
+     "date": "2026-11-29",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87618",
+     "title": "Block Library: Convert Site Title block to TypeScript",
+     "date": "2026-11-29",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87610",
+     "title": "Block Library: Convert Term Name block to TypeScript",
+     "date": "2026-11-29",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87617",
+     "title": "Block Library: Convert Site Tagline block to TypeScript",
+     "date": "2026-11-29",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87616",
+     "title": "Block Library: Convert Accordion block to TypeScript",
+     "date": "2026-11-29",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87615",
+     "title": "Block Library: Convert Accordion Heading block to TypeScript",
+     "date": "2026-11-29",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87614",
+     "title": "Block Library: Convert Accordion Panel block to TypeScript",
+     "date": "2026-11-29",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87613",
+     "title": "Block Library: Convert Accordion Item block to TypeScript",
+     "date": "2026-11-29",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87611",
+     "title": "Block Library: Convert Term Count block to TypeScript",
+     "date": "2026-11-29",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87609",
+     "title": "Block Library: Convert Term Template block to TypeScript",
+     "date": "2026-11-29",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87606",
+     "title": "Block Library: Convert Query Pagination block to TypeScript",
+     "date": "2026-11-29",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87607",
+     "title": "Block Library: Convert Query Title block to TypeScript",
+     "date": "2026-11-29",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87605",
+     "title": "Block Library: Convert Query Total block to TypeScript",
+     "date": "2026-11-29",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87603",
+     "title": "Block Library: Convert Post Comment block to TypeScript",
+     "date": "2026-11-29",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87602",
+     "title": "Block Library: Convert Comment Template block to TypeScript",
+     "date": "2026-11-29",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87601",
+     "title": "Block Library: Convert Comments Pagination block to TypeScript",
+     "date": "2026-11-29",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87600",
+     "title": "Block Library: Convert Latest Comments block to TypeScript",
+     "date": "2026-11-29",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87604",
+     "title": "Block Library: Convert Query Pagination Numbers block to TypeScript",
+     "date": "2026-11-29",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87599",
+     "title": "Block Library: Convert Comments Title block to TypeScript",
+     "date": "2026-11-29",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87596",
+     "title": "Block Library: Convert Comment Content block to TypeScript",
+     "date": "2026-11-28",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87594",
+     "title": "Block Library: Convert Comment Reply Link block to TypeScript",
+     "date": "2026-11-28",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87593",
+     "title": "Block Library: Convert Comment Date block to TypeScript",
+     "date": "2026-11-28",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87592",
+     "title": "Block Library: Convert Comment Edit Link block to TypeScript",
+     "date": "2026-11-28",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87586",
+     "title": "Block Library: Convert Query Pagination Next block to TypeScript",
+     "date": "2026-11-28",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87587",
+     "title": "Block Library: Convert Comment Author Name block to TypeScript",
+     "date": "2026-11-28",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87578",
+     "title": "Block Library: Convert Comments Pagination Numbers block to TypeScript",
+     "date": "2026-11-28",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87585",
+     "title": "Block Library: Convert Query No Results block to TypeScript",
+     "date": "2026-11-28",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87577",
+     "title": "Block Library: Convert Query Pagination Previous block to TypeScript",
+     "date": "2026-11-28",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87574",
+     "title": "Block Library: Convert Comment Author Avatar block to TypeScript",
+     "date": "2026-11-28",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87571",
+     "title": "Block Library: Convert Comments Pagination Previous block to TypeScript",
+     "date": "2026-11-28",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87570",
+     "title": "Block Library: Convert Comments Pagination Next block to TypeScript",
+     "date": "2026-11-28",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87551",
+     "title": "Block Library: Convert Categories block to TypeScript",
+     "date": "2026-11-28",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87549",
+     "title": "Block Library: Convert Calendar block to TypeScript",
+     "date": "2026-11-28",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87548",
+     "title": "Block Library: Convert Read More block to TypeScript",
+     "date": "2026-11-28",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87544",
+     "title": "Block Library: Convert Tag Cloud block to TypeScript",
+     "date": "2026-11-27",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87543",
+     "title": "Block Library: Convert RSS block to TypeScript",
+     "date": "2026-11-27",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87546",
+     "title": "Block Library: Convert Login/out block to TypeScript",
+     "date": "2026-11-27",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87527",
+     "title": "Block Library: Convert Archives block to TypeScript",
+     "date": "2026-11-27",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87489",
+     "title": "Block Library: Convert Template Part block to TypeScript",
+     "date": "2026-11-27",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87485",
+     "title": "Block Library: Convert Breadcrumbs block to TypeScript",
+     "date": "2026-11-27",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87411",
+     "title": "Block Library: Convert remaining shared utils to TypeScript",
+     "date": "2026-11-26",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87197",
+     "title": "Widgets: PR 3: Add split TypeScript project, convert index.ts, and add types field",
+     "date": "2026-11-26",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87312",
+     "title": "Block Editor: Return undefined from getBlockTreeBlock for stale controlled blocks",
+     "date": "2026-11-26",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87196",
+     "title": "Widgets: PR 2: Convert legacy-widget block subsystem to TypeScript",
+     "date": "2026-11-26",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87140",
+     "title": "Blocks: Convert remaining unit test files to TypeScript",
+     "date": "2026-11-26",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87190",
+     "title": "Data: Type coreDataStore with its runtime selectors and actions",
+     "date": "2026-11-26",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87195",
+     "title": "Widgets: PR 1: Convert widget-group block, utilities, and components to TypeScript",
+     "date": "2026-11-26",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87285",
+     "title": "Tests: Use strict assertions in Knowledge post type tests",
+     "date": "2026-11-25",
+     "kind": "tests"
+    },
+    {
+     "ref": "#87215",
+     "title": "Tests: Isolate block editor settings controller tests and use strict assertion",
+     "date": "2026-11-23",
+     "kind": "tests"
+    },
+    {
+     "ref": "#87132",
+     "title": "TypeScript: Add split project tsconfigs with checkJs: false for legacy packages",
+     "date": "2026-11-20",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87129",
+     "title": "Blocks: Convert raw handling reducers and converters tests to TypeScript",
+     "date": "2026-11-20",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87122",
+     "title": "Global Styles UI: Convert tests to TypeScript",
+     "date": "2026-11-20",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87126",
+     "title": "Blocks: Convert raw handling normalizers and cleaners tests to TypeScript",
+     "date": "2026-11-20",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#87060",
+     "title": "Data: Allow persistence plugin and interface to be used without options",
+     "date": "2026-11-20",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#86650",
+     "title": "Tests: Use strict assertions in REST comments controller tests",
+     "date": "2026-11-19",
+     "kind": "tests"
+    },
+    {
+     "ref": "#86651",
+     "title": "Tests: Use strict assertions in theme.json variables and variation tests",
+     "date": "2026-11-19",
+     "kind": "tests"
+    },
+    {
+     "ref": "#87058",
+     "title": "PHPStan: Fix dynamic calls to process_blocks_custom_css and enable dynamicCallOnStaticMethod rule",
+     "date": "2026-11-19",
+     "kind": "quality"
+    },
+    {
+     "ref": "#87057",
+     "title": "PHPStan: Enable numericOperandsInArithmeticOperators strict rule",
+     "date": "2026-11-19",
+     "kind": "quality"
+    },
+    {
+     "ref": "#86975",
+     "title": "Data: Convert withSelect tests to TypeScript",
+     "date": "2026-11-18",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#86989",
+     "title": "Data: Convert registry tests to TypeScript",
+     "date": "2026-11-18",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#86987",
+     "title": "Data: Convert useSuspenseSelect tests to TypeScript",
+     "date": "2026-11-18",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#86988",
+     "title": "Data: Convert private APIs tests to TypeScript",
+     "date": "2026-11-18",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#86994",
+     "title": "Data: Convert useSelect tests to TypeScript",
+     "date": "2026-11-18",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#86973",
+     "title": "Data: Convert withDispatch tests to TypeScript",
+     "date": "2026-11-18",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#86847",
+     "title": "Data: Convert redux-store core tests to TypeScript",
+     "date": "2026-11-17",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#86846",
+     "title": "Data: Convert persistence plugin tests to TypeScript",
+     "date": "2026-11-17",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#86931",
+     "title": "Data: Convert useDispatch tests to TypeScript",
+     "date": "2026-11-17",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#86616",
+     "title": "Data: Convert controls tests to TypeScript",
+     "date": "2026-11-13",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#86621",
+     "title": "Data: Convert registry selectors tests to TypeScript",
+     "date": "2026-11-13",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#86730",
+     "title": "Rich Text: Convert the tests to TypeScript",
+     "date": "2026-11-13",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#86080",
+     "title": "Tests: Use assertEqualHTML() and fix assertion order in Navigation block renderer tests",
+     "date": "2026-11-12",
+     "kind": "tests"
+    },
+    {
+     "ref": "#86146",
+     "title": "Tests: Use strict assertions in theme.json CSS variables test",
+     "date": "2026-11-12",
+     "kind": "tests"
+    },
+    {
+     "ref": "#86144",
+     "title": "Tests: Use strict assertions in block templates registry tests",
+     "date": "2026-11-12",
+     "kind": "tests"
+    },
+    {
+     "ref": "#86152",
+     "title": "Data: Convert the redux-store metadata tests to TypeScript",
+     "date": "2026-11-10",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#86156",
+     "title": "Data: Convert combineReducers and keyedReducer tests to TypeScript",
+     "date": "2026-11-10",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#86102",
+     "title": "Template Part: Fix boolean operator in description fallback",
+     "date": "2026-11-07",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#86108",
+     "title": "PHPStan: Ignore return.void errors for action callbacks",
+     "date": "2026-11-04",
+     "kind": "quality"
+    },
+    {
+     "ref": "#86106",
+     "title": "wp-build: Pass false instead of empty string as src in wp_register_script",
+     "date": "2026-11-03",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#86111",
+     "title": "Theme JSON Resolver: Document cached static properties as nullable",
+     "date": "2026-11-03",
+     "kind": "docs"
+    },
+    {
+     "ref": "#82817",
+     "title": "Block Supports: Allow CSS custom properties in block gap sanitization",
+     "date": "2026-11-02",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#83168",
+     "title": "Tests: Add unit test coverage for WP_REST_Icon_Collections_Controller",
+     "date": "2026-10-12",
+     "kind": "tests"
+    },
+    {
+     "ref": "#83845",
+     "title": "Tests: Verify localized data retention in override script test",
+     "date": "2026-09-30",
+     "kind": "tests"
+    },
+    {
+     "ref": "#83782",
+     "title": "Tests: Use strict assertions in override script tests",
+     "date": "2026-09-29",
+     "kind": "tests"
+    },
+    {
+     "ref": "#80172",
+     "title": "Add missing file-level and class-level docblocks to WP_Icon_Collections_Registry",
+     "date": "2026-07-14",
+     "kind": "docs"
+    },
+    {
+     "ref": "#80135",
+     "title": "Add missing docblocks to client-assets.php",
+     "date": "2026-07-13",
+     "kind": "docs"
+    },
+    {
+     "ref": "#80079",
+     "title": "Add missing @since, @param, and @return tags in REST API compat file",
+     "date": "2026-07-10",
+     "kind": "docs"
+    },
+    {
+     "ref": "#80033",
+     "title": "Added Missing Global Documentation",
+     "date": "2026-07-09",
+     "kind": "docs"
+    },
+    {
+     "ref": "#75004",
+     "title": "Add missing @global documentation in block library",
+     "date": "2026-02-01",
+     "kind": "docs"
+    },
+    {
+     "ref": "#75082",
+     "title": "Add missing @global documentation in rtl.php and meta-box.php",
+     "date": "2026-01-30",
+     "kind": "docs"
+    },
+    {
+     "ref": "#74973",
+     "title": "Added Missing Global Documentation class-wp-rest-block-editor-settings-controller file",
+     "date": "2026-01-27",
+     "kind": "docs"
+    }
+   ],
+   "open": [
+    {
+     "ref": "#88664",
+     "title": "Build Tooling: Check the package references of route test projects",
+     "date": "2026-12-16"
+    },
+    {
+     "ref": "#88616",
+     "title": "Extensible Site Editor: Handle a failed save when adding a new post",
+     "date": "2026-12-15"
+    },
+    {
+     "ref": "#86849",
+     "title": "Avatar: Enable viewport state values for image size",
+     "date": "2026-11-14"
+    },
+    {
+     "ref": "#86714",
+     "title": "Block Editor: Handle locked and single-use blocks cleanly on cut, paste, and warning actions",
+     "date": "2026-11-12"
+    },
+    {
+     "ref": "#86118",
+     "title": "Widget Dashboard: Remove private API usage from package",
+     "date": "2026-11-01"
+    },
+    {
+     "ref": "#86116",
+     "title": "Views: Remove private API usage from package",
+     "date": "2026-11-01"
+    }
+   ]
+  },
+  {
+   "slug": "ai",
+   "repo": "WordPress/ai",
+   "name": "WordPress AI",
+   "group": "wordpress",
+   "description": "The official WordPress AI plugin.",
+   "merged": [
+    {
+     "ref": "#1134",
+     "title": "Tests: Add unit test coverage for Connector Approval Admin_Page and Admin_Notice",
+     "date": "2026-10-08",
+     "kind": "tests"
+    },
+    {
+     "ref": "#1056",
+     "title": "Tests: Add unit test coverage for Logging\\Logging_Integration",
+     "date": "2026-09-22",
+     "kind": "tests"
+    },
+    {
+     "ref": "#1051",
+     "title": "Tests: Add unit test coverage for Logging\\AI_Request_Log_Schema",
+     "date": "2026-09-21",
+     "kind": "tests"
+    },
+    {
+     "ref": "#1038",
+     "title": "Tests: Add unit test coverage for Logging\\AI_Request_Log_Page",
+     "date": "2026-09-17",
+     "kind": "tests"
+    },
+    {
+     "ref": "#1033",
+     "title": "Tests: Add unit test coverage for Admin\\Upgrades\\Abstract_Upgrade",
+     "date": "2026-09-16",
+     "kind": "tests"
+    },
+    {
+     "ref": "#1022",
+     "title": "Tests: Add unit test coverage for Admin\\Deactivation routine",
+     "date": "2026-09-14",
+     "kind": "tests"
+    }
+   ],
+   "open": []
+  },
+  {
+   "slug": "presence-api",
+   "repo": "WordPress/presence-api",
+   "name": "Presence API",
+   "group": "wordpress",
+   "description": "Shows who is online and editing in WordPress.",
+   "merged": [
+    {
+     "ref": "#813",
+     "title": "Cover the admin bar, active-posts widget and Users list edge paths",
+     "date": "2026-10-13",
+     "kind": "tests"
+    },
+    {
+     "ref": "#787",
+     "title": "Let a site switch off the stale-screen notice",
+     "date": "2026-10-08",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#786",
+     "title": "Let a site switch off the online filter and count on Users",
+     "date": "2026-10-08",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#768",
+     "title": "Let a site switch off the Editors column on post lists",
+     "date": "2026-10-07",
+     "kind": "fixes"
+    }
+   ],
+   "open": []
+  },
+  {
+   "slug": "ipsum",
+   "repo": "WordPress/ipsum",
+   "name": "Ipsum theme",
+   "group": "wordpress",
+   "description": "A default block theme for WordPress.",
+   "merged": [
+    {
+     "ref": "#77",
+     "title": "Standardize titles in hidden patterns and add description to wide footer",
+     "date": "2026-10-28",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#93",
+     "title": "Fix ambiguous link texts by removing redundant post date links and adding screen reader text to comments CTA",
+     "date": "2026-10-28",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#109",
+     "title": "Use heading instead of paragraph for menu title in overlay contents pattern",
+     "date": "2026-09-28",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#76",
+     "title": "Fix missing footer in Index Sidebar template pattern",
+     "date": "2026-09-21",
+     "kind": "fixes"
+    }
+   ],
+   "open": []
+  },
+  {
+   "slug": "plugin-check",
+   "repo": "WordPress/plugin-check",
+   "name": "Plugin Check",
+   "group": "wordpress",
+   "description": "Checks plugins against the WordPress.org requirements.",
+   "merged": [
+    {
+     "ref": "#1485",
+     "title": "Tests: Add unit test coverage for Amend_Check_Result trait",
+     "date": "2026-10-11",
+     "kind": "tests"
+    },
+    {
+     "ref": "#1479",
+     "title": "Tests: Add unit test suite for Ignore_Matcher utility",
+     "date": "2026-09-20",
+     "kind": "tests"
+    },
+    {
+     "ref": "#1476",
+     "title": "Tests: Add unit test coverage for Readme_Utils trait",
+     "date": "2026-09-18",
+     "kind": "tests"
+    }
+   ],
+   "open": []
+  },
+  {
+   "slug": "sqlite-database-integration",
+   "repo": "WordPress/sqlite-database-integration",
+   "name": "SQLite Database Integration",
+   "group": "wordpress",
+   "description": "Runs WordPress on SQLite instead of MySQL.",
+   "merged": [
+    {
+     "ref": "#595",
+     "title": "Ignore inline REFERENCES clauses during CREATE TABLE to match MySQL",
+     "date": "2026-11-30",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#569",
+     "title": "Use '0' column defaults in non-strict INSERT statements",
+     "date": "2026-10-27",
+     "kind": "fixes"
+    }
+   ],
+   "open": []
+  },
+  {
+   "slug": "ai-provider-for-google",
+   "repo": "WordPress/ai-provider-for-google",
+   "name": "AI Provider for Google",
+   "group": "wordpress",
+   "description": "Connects WordPress AI to Google Gemini.",
+   "merged": [
+    {
+     "ref": "#49",
+     "title": "Tests: Add unit test coverage for GoogleTextToSpeechConversionModel",
+     "date": "2026-10-14",
+     "kind": "tests"
+    },
+    {
+     "ref": "#48",
+     "title": "Exclude tests and phpunit configuration from Composer archive",
+     "date": "2026-09-24",
+     "kind": "fixes"
+    }
+   ],
+   "open": []
+  },
+  {
+   "slug": "ai-provider-for-openai",
+   "repo": "WordPress/ai-provider-for-openai",
+   "name": "AI Provider for OpenAI",
+   "group": "wordpress",
+   "description": "Connects WordPress AI to OpenAI.",
+   "merged": [
+    {
+     "ref": "#53",
+     "title": "Add unit tests for OpenAiProvider",
+     "date": "2026-10-08",
+     "kind": "tests"
+    }
+   ],
+   "open": []
+  },
+  {
+   "slug": "ai-provider-for-anthropic",
+   "repo": "WordPress/ai-provider-for-anthropic",
+   "name": "AI Provider for Anthropic",
+   "group": "wordpress",
+   "description": "Connects WordPress AI to Anthropic.",
+   "merged": [
+    {
+     "ref": "#49",
+     "title": "Restore corrupted package metadata in composer.lock",
+     "date": "2026-10-23",
+     "kind": "fixes"
+    }
+   ],
+   "open": []
+  },
+  {
+   "slug": "two-factor",
+   "repo": "WordPress/two-factor",
+   "name": "Two Factor",
+   "group": "wordpress",
+   "description": "Two-factor sign-in for WordPress.",
+   "merged": [
+    {
+     "ref": "#981",
+     "title": "Add unit tests for site-wide enabled providers settings",
+     "date": "2026-11-01",
+     "kind": "tests"
+    }
+   ],
+   "open": []
+  },
+  {
+   "slug": "smtp",
+   "repo": "WordPress/smtp",
+   "name": "SMTP",
+   "group": "wordpress",
+   "description": "Sends WordPress email through an SMTP server.",
+   "merged": [
+    {
+     "ref": "#45",
+     "title": "Show the encrypted connection hint when certificate verification fails",
+     "date": "2026-11-17",
+     "kind": "fixes"
+    }
+   ],
+   "open": []
+  },
+  {
+   "slug": "wp-events-dashboard",
+   "repo": "WordPress/wp-events-dashboard",
+   "name": "WP Events Dashboard",
+   "group": "wordpress",
+   "description": "Tracks WordPress community events.",
+   "merged": [
+    {
+     "ref": "#3",
+     "title": "Remove accidentally committed node_modules and ignore in .gitignore",
+     "date": "2026-10-18",
+     "kind": "fixes"
+    }
+   ],
+   "open": []
+  },
+  {
+   "slug": "woocommerce-gateway-stripe",
+   "repo": "woocommerce/woocommerce-gateway-stripe",
+   "name": "WooCommerce Stripe",
+   "group": "woocommerce",
+   "description": "Stripe payments for WooCommerce stores.",
+   "merged": [
+    {
+     "ref": "#6290",
+     "title": "Fetch a completed Checkout Session once when it has no presentment details",
+     "date": "2026-12-14",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#6124",
+     "title": "Do not send failed order email when dispute puts order on hold",
+     "date": "2026-11-24",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#6123",
+     "title": "Use documented Action Scheduler hook for daily cleanup scheduling",
+     "date": "2026-10-21",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#6068",
+     "title": "Avoid overwriting Agentic Commerce add-on toggles after a failed settings fetch",
+     "date": "2026-10-19",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#6062",
+     "title": "Extend unit test coverage for WC_Stripe_Payment_Token_CC and WC_Stripe_Fingerprint_Trait",
+     "date": "2026-10-09",
+     "kind": "tests"
+    },
+    {
+     "ref": "#6016",
+     "title": "Extend unit test coverage for WC_Payment_Token_ACH and WC_Stripe_Klarna_Payment_Token",
+     "date": "2026-10-01",
+     "kind": "tests"
+    },
+    {
+     "ref": "#5976",
+     "title": "Extend unit test coverage for WC_Payment_Token_ACSS and WC_Payment_Token_Becs_Debit",
+     "date": "2026-09-22",
+     "kind": "tests"
+    },
+    {
+     "ref": "#5959",
+     "title": "Extend unit test coverage for WC_Payment_Token_Amazon_Pay and WC_Payment_Token_Bacs_Debit",
+     "date": "2026-09-18",
+     "kind": "tests"
+    },
+    {
+     "ref": "#5952",
+     "title": "Add unit tests for WC_Payment_Token_CashApp and WC_Payment_Token_Link",
+     "date": "2026-09-16",
+     "kind": "tests"
+    },
+    {
+     "ref": "#5941",
+     "title": "Add unit tests for WC_Payment_Token_SEPA",
+     "date": "2026-09-15",
+     "kind": "tests"
+    }
+   ],
+   "open": [
+    {
+     "ref": "#6323",
+     "title": "Seed E2E Stripe settings with express checkout keys",
+     "date": "2026-12-17"
+    },
+    {
+     "ref": "#6291",
+     "title": "Map Bulgarian provinces for express checkout addresses",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "slug": "woocommerce",
+   "repo": "woocommerce/woocommerce",
+   "name": "WooCommerce",
+   "group": "woocommerce",
+   "description": "The ecommerce platform for WordPress.",
+   "merged": [
+    {
+     "ref": "#70276",
+     "title": "Revoke downloadable permissions when refunding a product variation line item",
+     "date": "2026-11-11",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#70070",
+     "title": "Leverage is_admin() gate when initializing analytics integrations",
+     "date": "2026-10-26",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#70064",
+     "title": "Fix aria-label on Product Button inside Add to Cart form (WCAG 2.5.3)",
+     "date": "2026-10-22",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#68636",
+     "title": "Add unit tests for CSVUploadHelper",
+     "date": "2026-09-13",
+     "kind": "tests"
+    }
+   ],
+   "open": [
+    {
+     "ref": "#72331",
+     "title": "Fix checkout TypeError when a string field is posted as an array",
+     "date": "2026-12-16"
+    },
+    {
+     "ref": "#70759",
+     "title": "Prevent custom order status truncation exceeding database storage limit",
+     "date": "2026-11-07"
+    },
+    {
+     "ref": "#70588",
+     "title": "Add Store API unit tests for customer address updates and shipping rate selection",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "slug": "jetpack",
+   "repo": "Automattic/jetpack",
+   "name": "Jetpack",
+   "group": "woocommerce",
+   "description": "Security, performance and growth tools for WordPress.",
+   "merged": [
+    {
+     "ref": "#53925",
+     "title": "Forms: Provide fallback display name and hide empty IP in responses inspector",
+     "date": "2026-11-09",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#53926",
+     "title": "Memberships: Add filters to customize subscriber count format and join others text",
+     "date": "2026-10-27",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#52252",
+     "title": "Password Checker: Add unit test coverage for evaluation and entropy calculation",
+     "date": "2026-09-14",
+     "kind": "tests"
+    }
+   ],
+   "open": [
+    {
+     "ref": "#53927",
+     "title": "Image Compare: Handle image load failures gracefully without hiding the block",
+     "date": "2026-10-21"
+    },
+    {
+     "ref": "#52333",
+     "title": "Protect Status: Add unit test coverage for Plan class",
+     "date": "2026-09-15"
+    }
+   ]
+  },
+  {
+   "slug": "co-authors-plus",
+   "repo": "Automattic/co-authors-plus",
+   "name": "Co-Authors Plus",
+   "group": "woocommerce",
+   "description": "Several authors on one WordPress post.",
+   "merged": [
+    {
+     "ref": "#1499",
+     "title": "Make image_dimensions optional in filter_jetpack_open_graph_tags",
+     "date": "2026-10-30",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#1449",
+     "title": "Add unit test suite for CoAuthorsIterator",
+     "date": "2026-10-26",
+     "kind": "tests"
+    }
+   ],
+   "open": [
+    {
+     "ref": "#1578",
+     "title": "Filter oEmbed response data to use co-author display name and URL",
+     "date": "2026-11-03"
+    },
+    {
+     "ref": "#1558",
+     "title": "Filter author archive description for guest authors",
+     "date": "2026-10-31"
+    }
+   ]
+  },
+  {
+   "slug": "wordpress-activitypub",
+   "repo": "Automattic/wordpress-activitypub",
+   "name": "ActivityPub",
+   "group": "woocommerce",
+   "description": "Connects WordPress sites to the fediverse.",
+   "merged": [
+    {
+     "ref": "#4025",
+     "title": "Rate limit new follower notification emails to prevent spam",
+     "date": "2026-11-10",
+     "kind": "fixes"
+    }
+   ],
+   "open": []
+  },
+  {
+   "slug": "wp-graphql",
+   "repo": "wp-graphql/wp-graphql",
+   "name": "WPGraphQL",
+   "group": "wider",
+   "description": "A GraphQL API for WordPress.",
+   "merged": [
+    {
+     "ref": "#4805",
+     "title": "Purge Smart Cache responses for post types registered as an interface or union",
+     "date": "2026-12-16",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#4709",
+     "title": "Skip attaching field group interface to types where field name collides",
+     "date": "2026-11-18",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#4640",
+     "title": "Add unit test coverage for page template locations",
+     "date": "2026-11-05",
+     "kind": "tests"
+    },
+    {
+     "ref": "#4594",
+     "title": "Preserve Date Time Picker seconds and resolve nested row dates from stored values",
+     "date": "2026-10-29",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#4535",
+     "title": "Pass pinned ACF version through wp-env to WP-CLI",
+     "date": "2026-10-23",
+     "kind": "quality"
+    },
+    {
+     "ref": "#4343",
+     "title": "Add unit test coverage for Server ValidationRules",
+     "date": "2026-10-08",
+     "kind": "tests"
+    },
+    {
+     "ref": "#4321",
+     "title": "Add unit test coverage for Utils helper methods",
+     "date": "2026-09-16",
+     "kind": "tests"
+    }
+   ],
+   "open": []
+  },
+  {
+   "slug": "gatherpress",
+   "repo": "GatherPress/gatherpress",
+   "name": "GatherPress",
+   "group": "wider",
+   "description": "Event management for WordPress communities.",
+   "merged": [
+    {
+     "ref": "#2512",
+     "title": "Scheduled static-map cleanup and CLI command",
+     "date": "2026-11-28",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#2407",
+     "title": "Tests: Extend unit test coverage for Event and RSVP abilities",
+     "date": "2026-10-07",
+     "kind": "tests"
+    },
+    {
+     "ref": "#2337",
+     "title": "Add unit test suite for Autoloader class",
+     "date": "2026-09-24",
+     "kind": "tests"
+    },
+    {
+     "ref": "#2321",
+     "title": "Tests: Extend unit test coverage for Migrate pseudo post metas filter and inheritance",
+     "date": "2026-09-20",
+     "kind": "tests"
+    },
+    {
+     "ref": "#2315",
+     "title": "Tests: Add unit test coverage for Singleton trait",
+     "date": "2026-09-18",
+     "kind": "tests"
+    }
+   ],
+   "open": [
+    {
+     "ref": "#2742",
+     "title": "refactor(tests): relocate WordPress test suite to test/integration/php",
+     "date": "2026-11-29"
+    },
+    {
+     "ref": "#2511",
+     "title": "Separate pure unit tests from integration suite",
+     "date": "2026-10-24"
+    }
+   ]
+  },
+  {
+   "slug": "lifterlms",
+   "repo": "gocodebox/lifterlms",
+   "name": "LifterLMS",
+   "group": "wider",
+   "description": "Online courses on WordPress.",
+   "merged": [
+    {
+     "ref": "#3483",
+     "title": "Prevent unenrollment on order removal when student has another active order",
+     "date": "2026-11-23",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#3445",
+     "title": "Restrict membership auto-enroll course editing to admins and LMS managers",
+     "date": "2026-11-06",
+     "kind": "fixes"
+    }
+   ],
+   "open": []
+  },
+  {
+   "slug": "ai-provider-for-ollama",
+   "repo": "Fueled/ai-provider-for-ollama",
+   "name": "AI Provider for Ollama",
+   "group": "wider",
+   "description": "Connects WordPress AI to local models.",
+   "merged": [
+    {
+     "ref": "#108",
+     "title": "Tests: Add unit test coverage for decision results and model details cache",
+     "date": "2026-10-07",
+     "kind": "tests"
+    },
+    {
+     "ref": "#101",
+     "title": "Tests: Add unit test coverage for provider availability, error handling, and discovery timeout filters",
+     "date": "2026-09-25",
+     "kind": "tests"
+    }
+   ],
+   "open": []
+  },
+  {
+   "slug": "distributor",
+   "repo": "10up/distributor",
+   "name": "Distributor",
+   "group": "wider",
+   "description": "Shares content between WordPress sites.",
+   "merged": [
+    {
+     "ref": "#1402",
+     "title": "Add unit tests for RegisteredDataHandler",
+     "date": "2026-10-20",
+     "kind": "tests"
+    }
+   ],
+   "open": []
+  },
+  {
+   "slug": "faustjs",
+   "repo": "wpengine/faustjs",
+   "name": "Faust.js",
+   "group": "wider",
+   "description": "Headless WordPress sites with Next.js.",
+   "merged": [
+    {
+     "ref": "#2521",
+     "title": "Add comprehensive unit test suites for Cookies and OAuth classes",
+     "date": "2026-10-07",
+     "kind": "tests"
+    }
+   ],
+   "open": []
+  },
+  {
+   "slug": "mailchimp-for-wordpress",
+   "repo": "ibericode/mailchimp-for-wordpress",
+   "name": "Mailchimp for WordPress",
+   "group": "wider",
+   "description": "Newsletter sign-ups for WordPress.",
+   "merged": [
+    {
+     "ref": "#855",
+     "title": "Tests: Add unit test coverage for MC4WP_MailChimp_Subscriber",
+     "date": "2026-10-28",
+     "kind": "tests"
+    }
+   ],
+   "open": []
+  },
+  {
+   "slug": "fluent-smtp",
+   "repo": "WPManageNinja/fluent-smtp",
+   "name": "FluentSMTP",
+   "group": "wider",
+   "description": "Email delivery for WordPress.",
+   "merged": [
+    {
+     "ref": "#509",
+     "title": "Drop dev dependency bootstrap from committed classmap",
+     "date": "2026-12-06",
+     "kind": "fixes"
+    }
+   ],
+   "open": []
+  }
+ ]
+}
