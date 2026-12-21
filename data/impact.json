@@ -1,6 +1,6 @@
 {
- "checked_on": "2026-12-17",
- "reviews": 75,
+ "checked_on": "2026-12-21",
+ "reviews": 79,
  "core": {
   "commits": [
    {
@@ -588,9 +588,9 @@
   ]
  },
  "typescript": {
-  "mine": 199,
-  "total": 435,
-  "reviewed": 37,
+  "mine": 200,
+  "total": 437,
+  "reviewed": 38,
   "packages": {
    "Block Library": 77,
    "Editor": 34,
@@ -604,6 +604,7 @@
    "Block Directory": 5,
    "Widgets": 3,
    "Blocks": 3,
+   "Extensible Site Editor": 1,
    "Dashboard and Site Editor init": 1,
    "Block Editor": 1,
    "TypeScript": 1,
@@ -619,6 +620,18 @@
    "group": "wordpress",
    "description": "The WordPress block editor and site editor.",
    "merged": [
+    {
+     "ref": "#88616",
+     "title": "Extensible Site Editor: Handle a failed save when adding a new post",
+     "date": "2026-12-18",
+     "kind": "typescript"
+    },
+    {
+     "ref": "#88664",
+     "title": "Build Tooling: Check the package references of route test projects",
+     "date": "2026-12-17",
+     "kind": "fixes"
+    },
     {
      "ref": "#88484",
      "title": "Dashboard and Site Editor init: Add TypeScript projects",
@@ -1972,14 +1985,9 @@
    ],
    "open": [
     {
-     "ref": "#88664",
-     "title": "Build Tooling: Check the package references of route test projects",
-     "date": "2026-12-16"
-    },
-    {
-     "ref": "#88616",
-     "title": "Extensible Site Editor: Handle a failed save when adding a new post",
-     "date": "2026-12-15"
+     "ref": "#88796",
+     "title": "Block Editor: Don't cut blocks that can't be removed",
+     "date": "2026-12-18"
     },
     {
      "ref": "#86849",
@@ -1988,7 +1996,7 @@
     },
     {
      "ref": "#86714",
-     "title": "Block Editor: Handle locked and single-use blocks cleanly on cut, paste, and warning actions",
+     "title": "Block Editor: Hide the Remove button in the multiple usage warning when the block can't be removed",
      "date": "2026-11-12"
     },
     {
@@ -1998,7 +2006,7 @@
     },
     {
      "ref": "#86116",
-     "title": "Views: Remove private API usage from package",
+     "title": "Core Data: Make the getViewConfig selector public",
      "date": "2026-11-01"
     }
    ]
@@ -2277,6 +2285,12 @@
    "description": "Stripe payments for WooCommerce stores.",
    "merged": [
     {
+     "ref": "#6323",
+     "title": "Seed E2E Stripe settings with express checkout keys",
+     "date": "2026-12-18",
+     "kind": "fixes"
+    },
+    {
      "ref": "#6290",
      "title": "Fetch a completed Checkout Session once when it has no presentment details",
      "date": "2026-12-14",
@@ -2339,11 +2353,6 @@
    ],
    "open": [
     {
-     "ref": "#6323",
-     "title": "Seed E2E Stripe settings with express checkout keys",
-     "date": "2026-12-17"
-    },
-    {
      "ref": "#6291",
      "title": "Map Bulgarian provinces for express checkout addresses",
      "date": "2026-12-08"
@@ -2357,6 +2366,12 @@
    "group": "woocommerce",
    "description": "The ecommerce platform for WordPress.",
    "merged": [
+    {
+     "ref": "#72331",
+     "title": "Fix checkout TypeError when a string field is posted as an array",
+     "date": "2026-12-17",
+     "kind": "fixes"
+    },
     {
      "ref": "#70276",
      "title": "Revoke downloadable permissions when refunding a product variation line item",
@@ -2384,9 +2399,9 @@
    ],
    "open": [
     {
-     "ref": "#72331",
-     "title": "Fix checkout TypeError when a string field is posted as an array",
-     "date": "2026-12-16"
+     "ref": "#72417",
+     "title": "Read chosen shipping methods from the session in validate_selected_shipping_methods()",
+     "date": "2026-12-18"
     },
     {
      "ref": "#70759",
