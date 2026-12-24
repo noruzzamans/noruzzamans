@@ -1,8 +1,13 @@
 {
- "checked_on": "2026-12-21",
- "reviews": 79,
+ "checked_on": "2026-12-24",
+ "reviews": 95,
  "core": {
   "commits": [
+   {
+    "ref": "r66105",
+    "title": "Comments: Add a filter for comment types excluded by default",
+    "date": "2026-12-22"
+   },
    {
     "ref": "r66032",
     "title": "Editor: Show the featured image label in the post form",
@@ -589,7 +594,7 @@
  },
  "typescript": {
   "mine": 200,
-  "total": 437,
+  "total": 438,
   "reviewed": 38,
   "packages": {
    "Block Library": 77,
@@ -620,6 +625,30 @@
    "group": "wordpress",
    "description": "The WordPress block editor and site editor.",
    "merged": [
+    {
+     "ref": "#88796",
+     "title": "Block Editor: Don't cut blocks that can't be removed",
+     "date": "2026-12-23",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#89003",
+     "title": "Comments Title: Show \"Title\" in the template preview",
+     "date": "2026-12-23",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#86714",
+     "title": "Block Editor: Hide the Remove button in the multiple usage warning when the block can't be removed",
+     "date": "2026-12-22",
+     "kind": "fixes"
+    },
+    {
+     "ref": "#86116",
+     "title": "Core Data: Make the getViewConfig selector public",
+     "date": "2026-12-21",
+     "kind": "fixes"
+    },
     {
      "ref": "#88616",
      "title": "Extensible Site Editor: Handle a failed save when adding a new post",
@@ -1985,29 +2014,29 @@
    ],
    "open": [
     {
-     "ref": "#88796",
-     "title": "Block Editor: Don't cut blocks that can't be removed",
-     "date": "2026-12-18"
+     "ref": "#89051",
+     "title": "Editor: Show the View item in the admin bar of the site editor",
+     "date": "2026-12-24"
+    },
+    {
+     "ref": "#89027",
+     "title": "Block Editor: Show a notice when blocks can't be cut",
+     "date": "2026-12-23"
+    },
+    {
+     "ref": "#88934",
+     "title": "Core Data: Make the entity fields and actions config selectors public",
+     "date": "2026-12-22"
+    },
+    {
+     "ref": "#88906",
+     "title": "CustomGradientPicker: Keep focus when the last control point is removed",
+     "date": "2026-12-21"
     },
     {
      "ref": "#86849",
      "title": "Avatar: Enable viewport state values for image size",
      "date": "2026-11-14"
-    },
-    {
-     "ref": "#86714",
-     "title": "Block Editor: Hide the Remove button in the multiple usage warning when the block can't be removed",
-     "date": "2026-11-12"
-    },
-    {
-     "ref": "#86118",
-     "title": "Widget Dashboard: Remove private API usage from package",
-     "date": "2026-11-01"
-    },
-    {
-     "ref": "#86116",
-     "title": "Core Data: Make the getViewConfig selector public",
-     "date": "2026-11-01"
     }
    ]
   },
@@ -2173,7 +2202,18 @@
      "kind": "fixes"
     }
    ],
-   "open": []
+   "open": [
+    {
+     "ref": "#675",
+     "title": "Fix top-level OR in WHERE for UPDATE ... JOIN and SHOW statements",
+     "date": "2026-12-23"
+    },
+    {
+     "ref": "#670",
+     "title": "Resolve SELECT aliases before columns in HAVING",
+     "date": "2026-12-22"
+    }
+   ]
   },
   {
    "slug": "ai-provider-for-google",
@@ -2285,6 +2325,12 @@
    "description": "Stripe payments for WooCommerce stores.",
    "merged": [
     {
+     "ref": "#6345",
+     "title": "Keep longer PHP time limits during Stripe connection requests",
+     "date": "2026-12-23",
+     "kind": "fixes"
+    },
+    {
      "ref": "#6323",
      "title": "Seed E2E Stripe settings with express checkout keys",
      "date": "2026-12-18",
@@ -2353,6 +2399,11 @@
    ],
    "open": [
     {
+     "ref": "#6339",
+     "title": "Skip the order lookup in gateway title filters outside of orders",
+     "date": "2026-12-22"
+    },
+    {
      "ref": "#6291",
      "title": "Map Bulgarian provinces for express checkout addresses",
      "date": "2026-12-08"
@@ -2366,6 +2417,12 @@
    "group": "woocommerce",
    "description": "The ecommerce platform for WordPress.",
    "merged": [
+    {
+     "ref": "#70588",
+     "title": "Add Store API unit tests for customer address updates and shipping rate selection",
+     "date": "2026-12-21",
+     "kind": "tests"
+    },
     {
      "ref": "#72331",
      "title": "Fix checkout TypeError when a string field is posted as an array",
@@ -2399,6 +2456,11 @@
    ],
    "open": [
     {
+     "ref": "#72531",
+     "title": "Render HTML in product titles in the Mini-Cart block",
+     "date": "2026-12-22"
+    },
+    {
      "ref": "#72417",
      "title": "Read chosen shipping methods from the session in validate_selected_shipping_methods()",
      "date": "2026-12-18"
@@ -2407,11 +2469,6 @@
      "ref": "#70759",
      "title": "Prevent custom order status truncation exceeding database storage limit",
      "date": "2026-11-07"
-    },
-    {
-     "ref": "#70588",
-     "title": "Add Store API unit tests for customer address updates and shipping rate selection",
-     "date": "2026-11-03"
     }
    ]
   },
@@ -2442,6 +2499,11 @@
     }
    ],
    "open": [
+    {
+     "ref": "#56554",
+     "title": "Carousel: Let sites turn it off for individual gallery blocks",
+     "date": "2026-12-23"
+    },
     {
      "ref": "#53927",
      "title": "Image Compare: Handle image load failures gracefully without hiding the block",
@@ -2495,13 +2557,25 @@
    "description": "Connects WordPress sites to the fediverse.",
    "merged": [
     {
+     "ref": "#4309",
+     "title": "Update the PHPStan baseline for PHPStan 2.4.1",
+     "date": "2026-12-23",
+     "kind": "quality"
+    },
+    {
      "ref": "#4025",
      "title": "Rate limit new follower notification emails to prevent spam",
      "date": "2026-11-10",
      "kind": "fixes"
     }
    ],
-   "open": []
+   "open": [
+    {
+     "ref": "#4308",
+     "title": "Send the interaction policy of a post as arrays",
+     "date": "2026-12-23"
+    }
+   ]
   },
   {
    "slug": "wp-graphql",
@@ -2510,6 +2584,12 @@
    "group": "wider",
    "description": "A GraphQL API for WordPress.",
    "merged": [
+    {
+     "ref": "#4868",
+     "title": "Purge Smart Cache responses for taxonomies registered as an interface or union",
+     "date": "2026-12-24",
+     "kind": "fixes"
+    },
     {
      "ref": "#4805",
      "title": "Purge Smart Cache responses for post types registered as an interface or union",
@@ -2626,7 +2706,18 @@
      "kind": "fixes"
     }
    ],
-   "open": []
+   "open": [
+    {
+     "ref": "#3634",
+     "title": "Fix fatal error on quiz results when the attempt key is too long",
+     "date": "2026-12-23"
+    },
+    {
+     "ref": "#3633",
+     "title": "Fix courses missing from the Courses report when sorting by average progress or grade",
+     "date": "2026-12-23"
+    }
+   ]
   },
   {
    "slug": "ai-provider-for-ollama",
@@ -2664,7 +2755,13 @@
      "kind": "tests"
     }
    ],
-   "open": []
+   "open": [
+    {
+     "ref": "#1447",
+     "title": "Allow posts to be pushed again after the remote copy is deleted",
+     "date": "2026-12-23"
+    }
+   ]
   },
   {
    "slug": "faustjs",
@@ -2696,7 +2793,13 @@
      "kind": "tests"
     }
    ],
-   "open": []
+   "open": [
+    {
+     "ref": "#865",
+     "title": "Add SureForms integration",
+     "date": "2026-12-23"
+    }
+   ]
   },
   {
    "slug": "fluent-smtp",
@@ -2712,7 +2815,13 @@
      "kind": "fixes"
     }
    ],
-   "open": []
+   "open": [
+    {
+     "ref": "#555",
+     "title": "Cloudflare: accept user API tokens in the connection check",
+     "date": "2026-12-23"
+    }
+   ]
   }
  ]
 }
