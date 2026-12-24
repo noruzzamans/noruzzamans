@@ -45,6 +45,15 @@ PROJECTS = [
     ('WordPress/mcp-adapter', 'MCP Adapter', WP, 'Connects WordPress to AI agents through MCP.'),
     ('WordPress/php-toolkit', 'PHP Toolkit', WP, 'PHP components without dependencies.'),
     ('WordPress/contributor-toolkit', 'Contributor Toolkit', WP, 'Desktop tools for WordPress contributors.'),
+    ('WordPress/wordpress-playground', 'WordPress Playground', WP, 'Runs WordPress in the browser.'),
+    ('WordPress/twentytwentyfive', 'Twenty Twenty-Five', WP, 'The default block theme released with WordPress 6.7.'),
+    ('WordPress/WPCredits', 'WPCredits', WP, 'A WordPress Foundation program for university students.'),
+    ('WordPress/test-handbook', 'Test Team Handbook', WP, 'The handbook of the WordPress Test Team.'),
+    ('WordPress/hosting-handbook', 'Hosting Team Handbook', WP, 'The handbook of the WordPress Hosting Team.'),
+    ('WordPress/abilities-api', 'Abilities API', WP, 'Lets plugins and themes declare what they can do.'),
+    ('wptide/wptide', 'Tide', WP, 'Automated tests for WordPress.org themes and plugins.'),
+    ('wptide/docs', 'Tide documentation', WP, 'Documentation for the Tide project.'),
+    ('wp-cli/handbook', 'WP-CLI Handbook', WP, 'Documentation for the WordPress command line tool.'),
     ('woocommerce/woocommerce-gateway-stripe', 'WooCommerce Stripe', WOO, 'Stripe payments for WooCommerce stores.'),
     ('woocommerce/woocommerce', 'WooCommerce', WOO, 'The ecommerce platform for WordPress.'),
     ('Automattic/jetpack', 'Jetpack', WOO, 'Security, performance and growth tools for WordPress.'),
@@ -162,7 +171,7 @@ def kind(title):
         return 'fixes'
     if re.search(r'^tests?\b|\bunit tests?\b|\btest (coverage|suites?)\b|\bassert\w*\b|\bscript test\b', title, re.I):
         return 'tests'
-    if re.search(r'\b(docs?|docblocks?|documentation|document|readme|typo)\b', title, re.I):
+    if re.search(r'\b(docs?|docblocks?|documentation|document|handbook|readme|spelling|translat\w+|typos?)\b', title, re.I):
         return 'docs'
     if re.search(r'^ci\b|phpstan|phpcs|checkjs|tsconfig|typescript|lint|vendored|coding standards', title, re.I):
         return 'quality'

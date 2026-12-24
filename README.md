@@ -34,7 +34,7 @@ WordPress VIP hosting providers, enterprise agencies, and product businesses can
 
 ---
 
-## Contributions (41 Repositories)
+## Contributions (50 Repositories)
 
 - **[wordpress-develop](https://github.com/WordPress/wordpress-develop/pulls?q=is%3Apr+author%3Anoruzzamans)** -- WordPress Core development codebase.
 - **[smtp](https://github.com/WordPress/smtp/pulls?q=is%3Apr+author%3Anoruzzamans)** -- Official minimal, community-maintained WordPress SMTP and email delivery plugin.
@@ -53,6 +53,15 @@ WordPress VIP hosting providers, enterprise agencies, and product businesses can
 - **[php-toolkit](https://github.com/WordPress/php-toolkit/pulls?q=is%3Apr+author%3Anoruzzamans)** -- Zero-dependency PHP core components and stream utilities.
 - **[contributor-toolkit](https://github.com/WordPress/contributor-toolkit/pulls?q=is%3Apr+author%3Anoruzzamans)** -- Companion applications for WordPress Core contributors.
 - **[wp-events-dashboard](https://github.com/WordPress/wp-events-dashboard/pulls?q=is%3Apr+author%3Anoruzzamans)** -- WordPress community events dashboard and aggregator.
+- **[wordpress-playground](https://github.com/WordPress/wordpress-playground/pulls?q=is%3Apr+author%3Anoruzzamans)** -- WordPress in the browser through WebAssembly, including the Bengali documentation.
+- **[twentytwentyfive](https://github.com/WordPress/twentytwentyfive/pulls?q=is%3Apr+author%3Anoruzzamans)** -- Default block theme released with WordPress 6.7.
+- **[WPCredits](https://github.com/WordPress/WPCredits/pulls?q=is%3Apr+author%3Anoruzzamans)** -- WordPress Foundation contribution program for university students.
+- **[test-handbook](https://github.com/WordPress/test-handbook/pulls?q=is%3Apr+author%3Anoruzzamans)** -- Handbook of the WordPress Test Team.
+- **[hosting-handbook](https://github.com/WordPress/hosting-handbook/pulls?q=is%3Apr+author%3Anoruzzamans)** -- Handbook of the WordPress Hosting Team.
+- **[abilities-api](https://github.com/WordPress/abilities-api/pulls?q=is%3Apr+author%3Anoruzzamans)** -- API for declaring and discovering plugin, theme and core abilities.
+- **[wptide](https://github.com/wptide/wptide/pulls?q=is%3Apr+author%3Anoruzzamans)** -- Automated tests for WordPress.org themes and plugins.
+- **[wptide-docs](https://github.com/wptide/docs/pulls?q=is%3Apr+author%3Anoruzzamans)** -- Documentation for the Tide project.
+- **[handbook](https://github.com/wp-cli/handbook/pulls?q=is%3Apr+author%3Anoruzzamans)** -- Documentation for the WordPress command line tool.
 - **[woocommerce-gateway-stripe](https://github.com/woocommerce/woocommerce-gateway-stripe/pulls?q=is%3Apr+author%3Anoruzzamans)** -- Stripe payment gateway integration for WooCommerce.
 - **[woocommerce](https://github.com/woocommerce/woocommerce/pulls?q=is%3Apr+author%3Anoruzzamans)** -- Open-source eCommerce platform for WordPress.
 - **[jetpack](https://github.com/Automattic/jetpack/pulls?q=is%3Apr+author%3Anoruzzamans)** -- Security, performance, and site management tools for WordPress.
