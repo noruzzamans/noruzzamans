@@ -26,8 +26,9 @@ OTHERS_WORK = f'-user:{USER} -org:boom-devs'
 
 WP, WOO, WIDER = 'wordpress', 'woocommerce', 'wider'
 
-# Keep in step with the repository list in README.md. A project
-# appears on the site once it has a merged pull request.
+# Keep in step with the repository list in README.md, but leave out projects
+# where the work is only documentation or translation. A project appears on
+# the site once it has a merged pull request.
 PROJECTS = [
     ('WordPress/gutenberg', 'Gutenberg', WP, 'The WordPress block editor and site editor.'),
     ('WordPress/ai', 'WordPress AI', WP, 'The official WordPress AI plugin.'),
@@ -45,15 +46,7 @@ PROJECTS = [
     ('WordPress/mcp-adapter', 'MCP Adapter', WP, 'Connects WordPress to AI agents through MCP.'),
     ('WordPress/php-toolkit', 'PHP Toolkit', WP, 'PHP components without dependencies.'),
     ('WordPress/contributor-toolkit', 'Contributor Toolkit', WP, 'Desktop tools for WordPress contributors.'),
-    ('WordPress/wordpress-playground', 'WordPress Playground', WP, 'Runs WordPress in the browser.'),
     ('WordPress/twentytwentyfive', 'Twenty Twenty-Five', WP, 'The default block theme released with WordPress 6.7.'),
-    ('WordPress/WPCredits', 'WPCredits', WP, 'A WordPress Foundation program for university students.'),
-    ('WordPress/test-handbook', 'Test Team Handbook', WP, 'The handbook of the WordPress Test Team.'),
-    ('WordPress/hosting-handbook', 'Hosting Team Handbook', WP, 'The handbook of the WordPress Hosting Team.'),
-    ('WordPress/abilities-api', 'Abilities API', WP, 'Lets plugins and themes declare what they can do.'),
-    ('wptide/wptide', 'Tide', WP, 'Automated tests for WordPress.org themes and plugins.'),
-    ('wptide/docs', 'Tide documentation', WP, 'Documentation for the Tide project.'),
-    ('wp-cli/handbook', 'WP-CLI Handbook', WP, 'Documentation for the WordPress command line tool.'),
     ('woocommerce/woocommerce-gateway-stripe', 'WooCommerce Stripe', WOO, 'Stripe payments for WooCommerce stores.'),
     ('woocommerce/woocommerce', 'WooCommerce', WOO, 'The ecommerce platform for WordPress.'),
     ('Automattic/jetpack', 'Jetpack', WOO, 'Security, performance and growth tools for WordPress.'),
